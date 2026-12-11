@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<HTML lang="id">
+
+<HEAD>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <TITLE>Pendaftaran Fans Club</TITLE>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</HEAD>
+
+<BODY>
+    <img class="banner" src="scr/img/banner-album.jpg" alt="Banner fans club">
+
+    <div class="wrap">
+        <h1>Fans Club</h1>
+        <p>Daftar untuk mendapat kabar rilisan dan konser terbaru. Isi data lalu klik <b>Daftar</b>.</p>
+
+        <div class="grid-3" id="manfaat-fans-club">
+            <div class="card">
+                <h3>Rilisan baru</h3>
+                <p>Kabar album, single, dan video terbaru.</p>
+            </div>
+            <div class="card">
+                <h3>Jadwal konser</h3>
+                <p>Info penampilan FSTVLST di kotamu.</p>
+            </div>
+            <div class="card">
+                <h3>Merchandise</h3>
+                <p>Info produk dan cendera mata band.</p>
+            </div>
+        </div>
+
+        <form id="form-pendaftaran">
+            <fieldset>
+                <legend>Data Penggemar</legend>
+                <p class="bantuan">Kolom bertanda * wajib diisi.</p>
+                <table class="form">
+                    <tr>
+                        <td><label for="nama">Nama Lengkap *</label></td>
+                        <td><input type="text" id="nama" name="nama" required minlength="3" maxlength="60" autocomplete="name" placeholder="Nama sesuai identitas"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="email">Email *</label></td>
+                        <td><input type="email" id="email" name="email" required autocomplete="email" placeholder="nama@email.com"></td>
+                    </tr>
+                    <tr>
+                        <td><label for="pass">Password *</label></td>
+                        <td>
+                            <input type="password" id="pass" name="pass" required minlength="6" autocomplete="new-password">
+                            <p class="bantuan">Minimal 6 karakter.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="lahir">Tanggal Lahir</label></td>
+                        <td><input type="date" id="lahir" name="lahir"></td>
+                    </tr>
+                    <tr>
+                        <td>Jenis Kelamin</td>
+                        <td>
+                            <label><input type="radio" name="jk" value="L" checked> Laki-laki</label>
+                            <label><input type="radio" name="jk" value="P"> Perempuan</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="album">Album Favorit</label></td>
+                        <td>
+                            <select id="album" name="album">
+                                <option value="hk">Hits Kitsch (2014)</option>
+                                <option value="f2">Fstvlst II (2020)</option>
+                                <option value="pd" selected>Paradoks Diametral (2026)</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="kota">Kota</label></td>
+                        <td>
+                            <select id="kota" name="kota">
+                                <option value="jkt">Jakarta</option>
+                                <option value="bdg">Bandung</option>
+                                <option value="sby">Surabaya</option>
+                                <option value="lain">Lainnya</option>
+                            </select>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Info yang Diinginkan</td>
+                        <td>
+                            <label><input type="checkbox" name="info" value="rilis"> Rilisan baru</label>
+                            <label><input type="checkbox" name="info" value="konser"> Jadwal konser</label>
+                            <label><input type="checkbox" name="info" value="merch"> Merchandise</label>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><label for="pesan">Pesan</label></td>
+                        <td>
+                            <textarea id="pesan" name="pesan" rows="4" maxlength="300" placeholder="Tulis pesan untuk FSTVLST (opsional)"></textarea>
+                            <p class="bantuan">Maksimal 300 karakter.</p>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td>
+                            <input type="submit" value="Daftar">
+                            <input type="reset" value="Reset">
+                        </td>
+                    </tr>
+                </table>
+            </fieldset>
+        </form>
+
+        <hr>
+    </div>
+</BODY>
+
+</HTML>

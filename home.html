@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<HTML lang="id">
+
+<HEAD>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <TITLE>Halaman Utama</TITLE>
+    <link rel="stylesheet" href="style.css">
+</HEAD>
+
+<BODY>
+    <a id="atas"></a>
+
+    <div class="sampul">
+        <img class="banner" src="scr/img/banner-album.jpg" alt="Banner album">
+    </div>
+
+    <div class="wrap">
+
+        <!-- ===== PEMBUKA ===== -->
+        <div class="pembuka" id="beranda">
+            <h1>Selamat Datang</h1>
+            <h2>Tiga album, satu perjalanan musik</h2>
+        </div>
+
+        <marquee class="running" behavior="scroll" direction="left" scrollamount="6">
+            Album terbaru: Paradoks Diametral (2026) &bull; Jelajahi tiga album FSTVLST
+        </marquee>
+
+        <div class="statistik">
+            <div class="stat"><b>3</b><span>Album studio</span></div>
+            <div class="stat"><b>31</b><span>Lagu di tiga album</span></div>
+            <div class="stat"><b>2011</b><span>Tahun terbentuk</span></div>
+        </div>
+
+        <div class="kutipan">
+            Almost Rock Barely Art
+            <cite>Slogan FSTVLST, kolektif rock alternatif asal Yogyakarta</cite>
+        </div>
+
+        <!-- ===== TENTANG ===== -->
+        <div class="card">
+            <h3>Tentang Website Ini</h3>
+            <p class="lead">Selamat datang di website informasi FSTVLST (dibaca: Festivalist), sebuah wadah digital yang memperkenalkan perjalanan trilogi album studio dari grup rock alternatif ikonis asal Yogyakarta ini. Di sini, Anda dapat menjelajahi detail dan karakteristik dari tiga karya besar mereka, mulai dari album debut Hits Kitsch (2014) yang menabrakkan idealisme seni dengan pasar komersial, album kedua FSTVLST II (2020) yang sarat akan pesan kemanusiaan di tengah pandemi, hingga rilisan teranyar Paradoks Diametral (2026) yang mengeksplorasi eksperimen musik synth dan new wave.</p>
+            <div class="catatan">
+                <span class="badge biru">Proyek latihan</span>
+                <p>Website ini dibuat secara mandiri sebagai proyek latihan untuk mata kuliah Programming WEB dengan menerapkan standarisasi kode HTML dan CSS dasar secara murni tanpa menggunakan framework bantuan apa pun. Guna memenuhi tugas teknis yang diberikan, arsitektur tata letak (layout) website ini dibangun sepenuhnya menggunakan sistem frame konvensional yang membagi halaman menjadi empat bagian utama secara presisi, yaitu komponen header di sisi atas, bilah navigasi menu di sisi kiri, ruang isi/konten di sisi kanan, serta footer di sisi bawah halaman.</p>
+            </div>
+        </div>
+
+        <!-- ===== ALBUM TERBARU ===== -->
+        <div class="album pd baru">
+            <span class="stiker">BARU 2026</span>
+            <img class="cover" src="scr/img/cover-paradoks-diametral.jpg" alt="Cover album Paradoks Diametral" title="Paradoks Diametral">
+            <div>
+                <h2>Paradoks Diametral</h2>
+                <span class="tahun">Album terbaru &bull; 2026</span>
+                <p>Album studio ketiga yang dirilis pada 1 Mei 2026. FSTVLST memadukan synth, new wave, dan melancholy disco dengan lirik yang berat, sehingga kerasnya realitas terdengar seperti ajakan berdansa.</p>
+            </div>
+        </div>
+
+        <!-- ===== DISKOGRAFI ===== -->
+        <h3 class="judul-bagian">Diskografi</h3>
+        <div class="disko" id="diskografi">
+            <div>
+                <span class="th">2014</span>
+                <span class="nm">Hits Kitsch</span>
+                <span class="ket">Album perdana &bull; 10 lagu</span>
+            </div>
+            <div>
+                <span class="th">2020</span>
+                <span class="nm">Fstvlst II</span>
+                <span class="ket">Album kedua &bull; 9 lagu</span>
+            </div>
+            <div>
+                <span class="th">2026</span>
+                <span class="nm">Paradoks Diametral</span>
+                <span class="ket">Album ketiga &bull; 12 lagu</span>
+            </div>
+        </div>
+        <p>Lihat selengkapnya di halaman Album.</p>
+
+        <!-- ===== TONTON & AUDIO ===== -->
+        <h3 class="judul-bagian">Tonton &amp; Audio</h3>
+        <div class="putar" id="audio-video">
+            <div class="card">
+                <h3>Video</h3>
+                <video width="640" controls poster="scr/img/poster-video.jpg" preload="metadata">
+                    <source src="scr/videos/fstvlst-video.mp4" type="video/mp4">
+                    Browser Anda tidak mendukung tag video.
+                </video>
+            </div>
+
+            <div class="kolom">
+                <div class="card">
+                    <h3>Audio</h3>
+                    <audio controls>
+                        <source src="scr/audio/fstvlst-audio.mp3" type="audio/mpeg">
+                        Browser Anda tidak mendukung tag audio.
+                    </audio>
+                </div>
+
+                <div class="card">
+                    <h3>Lagu Sorotan</h3>
+                    <ul class="sorotan">
+                        <li><b>Hits Kitsch</b><br>Menantang Rasi Bintang, Hal-Hal Ini Terjadi</li>
+                        <li><b>Fstvlst II</b><br>Gas, Mesin, Kamis</li>
+                        <li><b>Paradoks Diametral</b><br>Objek Vital Nasional, Jefferson</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== TAHUKAH KAMU ===== -->
+        <h3 class="judul-bagian">Tahukah Kamu?</h3>
+        <div class="tanya" id="tanya-jawab">
+            <div>
+                <h4>Bagaimana FSTVLST terbentuk?</h4>
+                <p>FSTVLST dibentuk pada tahun 2011 sebagai evolusi dari band Jenny. Pergantian nama itu ditandai dengan album perdana mereka, Hits Kitsch (2014).</p>
+            </div>
+            <div>
+                <h4>Apa arti nama album Hits Kitsch?</h4>
+                <p>Nama ini menggabungkan "Hits" (populer, selera tinggi) dan "Kitsch" (murahan, selera rendah). Perpaduan yang saling bertabrakan itu menggambarkan benturan antara idealisme seni dan pasar komersial.</p>
+            </div>
+            <div>
+                <h4>Siapa yang memproduseri Paradoks Diametral?</h4>
+                <p>Album ini diproduseri oleh Roby Setiawan dan Iga Massardi, dan dirilis pada 1 Mei 2026.</p>
+            </div>
+            <div>
+                <h4>Lagu mana yang menghormati Aksi Kamisan?</h4>
+                <p>Lagu "Kamis" dari album FSTVLST II (2020). Di album yang sama ada "Mesin", yang mengkritik kapitalisme.</p>
+            </div>
+        </div>
+
+        <hr>
+    </div>
+</BODY>
+
+</HTML>
